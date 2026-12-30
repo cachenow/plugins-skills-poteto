@@ -1,3 +1,6 @@
+https://github.com/cursor/plugins/tree/main/pstack
+“github.com/cursor/plugins…读一下这个仓库的说明，先确认我现在用的工具能不能装。能装就一步步带我来，每步等我确认；不能装就直说，别硬编。然后选一个合适的 skill，陪我做个小功能，动手前先给我看计划。”
+
 # Cursor plugins
 
 Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own `.cursor-plugin/plugin.json` manifest.
